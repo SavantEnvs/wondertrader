@@ -1,0 +1,116 @@
+{
+ "CFFEX": {
+  "IC": {
+   "covermode": 0,
+   "pricemode": 0,
+   "category": 1,
+   "precision": 1,
+   "pricetick": 0.2,
+   "volscale": 200,
+   "name": "中证",
+   "exchg": "CFFEX",
+   "session": "SD0930",
+   "holiday": "CHINA"
+  },
+  "IF": {
+   "covermode": 0,
+   "pricemode": 0,
+   "category": 1,
+   "precision": 1,
+   "pricetick": 0.2,
+   "volscale": 300,
+   "name": "沪深",
+   "exchg": "CFFEX",
+   "session": "SD0930",
+   "holiday": "CHINA"
+  },
+  "IH": {
+   "covermode": 0,
+   "pricemode": 0,
+   "category": 1,
+   "precision": 1,
+   "pricetick": 0.2,
+   "volscale": 300,
+   "name": "上证",
+   "exchg": "CFFEX",
+   "session": "SD0930",
+   "holiday": "CHINA"
+  }
+ },
+ "CZCE": {
+  "AP": {
+   "covermode": 0,
+   "pricemode": 0,
+   "category": 1,
+   "precision": 0,
+   "pricetick": 1.0,
+   "volscale": 10,
+   "name": "苹果",
+   "exchg": "CZCE",
+   "session": "FD0900",
+   "holiday": "CHINA"
+  },
+  "CF": {
+   "covermode": 0,
+   "pricemode": 0,
+   "category": 1,
+   "precision": 0,
+   "pricetick": 5.0,
+   "volscale": 5,
+   "name": "郑棉",
+   "exchg": "CZCE",
+   "session": "FN2300",
+   "holiday": "CHINA"
+  },
+  "CJ": {
+   "covermode": 0,
+   "pricemode": 0,
+   "category": 1,
+   "precision": 0,
+   "pricetick": 5.0,
+   "volscale": 5,
+   "name": "红枣",
+   "exchg": "CZCE",
+   "session": "FD0900",
+   "holiday": "CHINA"
+  }
+ },
+ "DCE": {
+  "a": {
+   "covermode": 0,
+   "pricemode": 0,
+   "category": 1,
+   "precision": 0,
+   "pricetick": 1.0,
+   "volscale": 10,
+   "name": "豆一",
+   "exchg": "DCE",
+   "session": "FN2300",
+   "holiday": "CHINA"
+  },
+  "b": {
+   "covermode": 0,
+   "pricemode": 0,
+   "category": 1,
+   "precision": 0,
+   "pricetick": 1.0,
+   "volscale": 10,
+   "name": "豆二",
+   "exchg": "DCE",
+   "session": "FN2300",
+   "holiday": "CHINA"
+  },
+  "bb": {
+   "covermode": 0,
+   "pricemode": 0,
+   "category": 1,
+   "precision": 2,
+   "pricetick": 0.05,
+   "volscale": 500,
+   "name": "胶板",
+   "exchg": "DCE",
+   "session": "FD0900",
+   "holiday": "CHINA"
+  }
+ }
+}

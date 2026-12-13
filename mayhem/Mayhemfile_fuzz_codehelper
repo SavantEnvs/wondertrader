@@ -1,0 +1,11 @@
+project: savantenvs/wondertrader
+target: fuzz_codehelper
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_codehelper/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_codehelper
+    libfuzzer: true
+    timeout: 5

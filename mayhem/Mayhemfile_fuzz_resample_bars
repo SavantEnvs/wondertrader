@@ -1,0 +1,11 @@
+project: savantenvs/wondertrader
+target: fuzz_resample_bars
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_resample_bars/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_resample_bars
+    libfuzzer: true
+    timeout: 5

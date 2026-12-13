@@ -1,0 +1,11 @@
+project: savantenvs/wondertrader
+target: fuzz_basedata
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_basedata/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_basedata
+    libfuzzer: true
+    timeout: 5

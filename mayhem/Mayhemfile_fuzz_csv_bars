@@ -1,0 +1,11 @@
+project: savantenvs/wondertrader
+target: fuzz_csv_bars
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_csv_bars/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_csv_bars
+    libfuzzer: true
+    timeout: 5

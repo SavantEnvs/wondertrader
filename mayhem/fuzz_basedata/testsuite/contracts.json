@@ -1,0 +1,80 @@
+{
+ "CFFEX": {
+  "IC2204": {
+   "name": "中证2204",
+   "code": "IC2204",
+   "exchg": "CFFEX",
+   "product": "IC",
+   "maxlimitqty": 20,
+   "maxmarketqty": 10
+  },
+  "IC2205": {
+   "name": "中证2205",
+   "code": "IC2205",
+   "exchg": "CFFEX",
+   "product": "IC",
+   "maxlimitqty": 20,
+   "maxmarketqty": 10
+  },
+  "IC2206": {
+   "name": "中证2206",
+   "code": "IC2206",
+   "exchg": "CFFEX",
+   "product": "IC",
+   "maxlimitqty": 20,
+   "maxmarketqty": 10
+  }
+ },
+ "CZCE": {
+  "AP204": {
+   "name": "苹果204",
+   "code": "AP204",
+   "exchg": "CZCE",
+   "product": "AP",
+   "maxlimitqty": 1000,
+   "maxmarketqty": 200
+  },
+  "AP205": {
+   "name": "苹果205",
+   "code": "AP205",
+   "exchg": "CZCE",
+   "product": "AP",
+   "maxlimitqty": 1000,
+   "maxmarketqty": 200
+  },
+  "AP210": {
+   "name": "苹果210",
+   "code": "AP210",
+   "exchg": "CZCE",
+   "product": "AP",
+   "maxlimitqty": 1000,
+   "maxmarketqty": 200
+  }
+ },
+ "DCE": {
+  "a2205": {
+   "name": "豆一2205",
+   "code": "a2205",
+   "exchg": "DCE",
+   "product": "a",
+   "maxlimitqty": 1000,
+   "maxmarketqty": 1000
+  },
+  "a2207": {
+   "name": "豆一2207",
+   "code": "a2207",
+   "exchg": "DCE",
+   "product": "a",
+   "maxlimitqty": 1000,
+   "maxmarketqty": 1000
+  },
+  "a2209": {
+   "name": "豆一2209",
+   "code": "a2209",
+   "exchg": "DCE",
+   "product": "a",
+   "maxlimitqty": 1000,
+   "maxmarketqty": 1000
+  }
+ }
+}
